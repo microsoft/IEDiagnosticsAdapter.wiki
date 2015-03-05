@@ -1,0 +1,1 @@
+#Using the IE Diagnostics Adapter
