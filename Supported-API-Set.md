@@ -104,6 +104,7 @@ scriptParsed | Yes |
 
 ##IE Notifications
 The list below are not in the Chrome remote protocol and are only in the IE proxy.
+
 API | Implemented In Proxy | Comments
 ------------ | ------------- | -------------
 webWorkerStarted| Yes| Fired when a web worker is created
