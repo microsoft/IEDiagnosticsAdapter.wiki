@@ -4,7 +4,7 @@ The table below is a summary of the support for the various [Chrome remote debug
 API Family | Support
 ------------ | -------------
 Console | None
-[Debugging](Debugging) | Almost everything
+[Debugging](#Debugging) | Almost everything
 DOM | None
 DOM Debugger | None
 Input | None
