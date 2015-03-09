@@ -3,19 +3,38 @@ The table below is a summary of the support for the various [Chrome remote debug
 
 API Family | Support
 ------------ | -------------
-Console | None
+[Console](#Console) | None
 [Debugging](#Debugging) | Almost everything
-DOM | None
-DOM Debugger | None
-Input | None
-Network | None
-Page | None
-Runtime | None
-Timeline | None
+[DOM](#DOM)  | None
+[DOM Debugger](#DOM-Debugger)  | None
+[Input](#Input)  | None
+[Network](#Network)  | None
+[Page](#Page)  | None
+[Runtime](#Runtime)  | None
+[Timeline](#Timeline)  | None
 
 #Console
 
 #Debugging
+API | Implemented In Proxy
+------------ | -------------
+disable | Yes
+enable | Yes
+evaluateOnCallFrame | Yes
+getScriptSource | Partial
+pause | Yes
+removeBreakpoint | Yes
+resume | Yes
+searchInContent | Partial
+setBreakpoint | Yes
+setBreakpointByUrl | Partial
+setBreakpointsActive | Yes
+setPauseOnExceptions | Partial
+setScriptSource | No
+stepInto | Yes
+stepOut | Yes
+stepOver | Yes
+
 
 #DOM
 
