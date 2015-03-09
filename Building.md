@@ -15,15 +15,19 @@ This project makes use of the popular C++ library [Boost](http://www.boost.org/)
 
 ##Install WebSockets++ 
 This projects makes use of the awesome websocket library [WebSocket++](http://www.zaphoyd.com/websocketpp/). If you already have WebSockets++ or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
+
 1. Download the source code zip for the [0.5 release](https://github.com/zaphoyd/websocketpp/releases/tag/0.5) from github https://github.com/zaphoyd/websocketpp/releases/tag/0.5
 2. Unpack the zip into $\external 
 
+
 ##Using other directories
 If you have any of the external dependencies already on your box you can use them by including their directories by:
+
 1. Open Visual Studio and the project 
 2. Right click on the `IEDiagnosticAdapter` and choose `Properties`
 3. In the properties dialog go to `C/C++ -> General` 
 4. On the "Additional Include Directories` choose edit
 5. Add your directories in the new dialog
+
 
 #Building
