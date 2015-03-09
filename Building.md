@@ -2,8 +2,7 @@
 
 ##Install VS 2013 
 For this project we've been working in VS2013 and haven't tested any other build environments so can't recommend them. There is a free version of Visual Studio, the community edition, available from:
-https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx
-Just download and install it.
+https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx just download and install it.
 
 ##Installing Boost
 This project makes use of the popular C++ library [Boost](http://www.boost.org/), which you'll need to download and setup. If you already have boost or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
@@ -31,3 +30,4 @@ If you have any of the external dependencies already on your box you can use the
 
 
 #Building
+Once you're setup building is as easy as opening up the solution in Visual Studio and hitting build. Build will drop the exe in the bin directory (either debug or release).
