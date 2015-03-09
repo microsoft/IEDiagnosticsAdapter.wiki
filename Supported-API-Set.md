@@ -12,40 +12,102 @@ API Family | Support
 [Page](#Page)  | None
 [Runtime](#Runtime)  | None
 [Timeline](#Timeline)  | None
+[Notifications](#Notifications) | Partial
 
-#Console
+##Console
 
-#Debugging
-API | Implemented In Proxy
------------- | -------------
-disable | Yes
-enable | Yes
-evaluateOnCallFrame | Yes
-getScriptSource | Partial
-pause | Yes
-removeBreakpoint | Yes
-resume | Yes
-searchInContent | Partial
-setBreakpoint | Yes
-setBreakpointByUrl | Partial
-setBreakpointsActive | Yes
-setPauseOnExceptions | Partial
-setScriptSource | No
-stepInto | Yes
-stepOut | Yes
-stepOver | Yes
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
+
+
+
+
+##Debugging
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+disable | Yes |
+enable | Yes |
+evaluateOnCallFrame | Yes |
+getScriptSource | Partial |
+pause | Yes |
+removeBreakpoint | Yes |
+resume | Yes |
+searchInContent | Partial |
+setBreakpoint | Yes |
+setBreakpointByUrl | Partial |
+setBreakpointsActive | Yes |
+setPauseOnExceptions | Partial |
+setScriptSource | No |
+stepInto | Yes |
+stepOut | Yes |
+stepOver | Yes |
 
 
 #DOM
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
 
-#DOM Debugger
 
-#Input
 
-#Network
+##DOM Debugger
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
 
-#Page
 
-#Runtime
 
-#Timeline
+##Input
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
+
+
+
+##Network
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
+
+
+
+##Page
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
+
+
+
+##Runtime
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
+
+
+
+##Timeline
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+Placeholder| NA | None
+
+
+##Notifications
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+breakpointResolved | Yes |
+globalObjectCleared | Yes |
+paused | Yes |
+resumed | Yes |
+scriptFailedToParse | Yes |
+scriptParsed | Yes |
+
+##IE Notifications
+The list below are not in the Chrome remote protocol and are only in the IE proxy.
+API | Implemented In Proxy | Comments
+------------ | ------------- | -------------
+webWorkerStarted| Yes| Fired when a web worker is created
+webWorkerFinished| Yes| Fired when a web worker is terminated
+
+
+
