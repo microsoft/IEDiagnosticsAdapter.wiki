@@ -8,10 +8,10 @@ Just download and install it.
 ##Installing Boost
 This project makes use of the popular C++ library [Boost](http://www.boost.org/), which you'll need to download and setup. If you already have boost or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
 
-1 Download boost from http://www.boost.org/users/download/#live
-2 Unzip to $\External
-3 Open a cmd prompt run in the directory above 4. Run bootstrap.bat
-4 Run br
+1. Download boost from http://www.boost.org/users/download/#live
+2. Unzip to $\External
+3. Open a cmd prompt run in the directory above 4. Run bootstrap.bat
+4. Run br
 
 ##Install WebSockets++ 
 This projects makes use of the awesome websocket library [WebSocket++](http://www.zaphoyd.com/websocketpp/). If you already have WebSockets++ or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
