@@ -31,7 +31,7 @@ If you have any of the external dependencies already on your box you can use the
 1. Open Visual Studio and the project 
 2. Right click on the `IEDiagnosticAdapter` and choose `Properties`
 3. In the properties dialog go to `C/C++ -> General` 
-4. On the "Additional Include Directories` choose edit
+4. On the `Additional Include Directories` choose edit
 5. Add your directories in the new dialog
 
 
