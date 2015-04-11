@@ -9,13 +9,13 @@ This project makes use of the popular C++ library [Boost](http://www.boost.org/)
 
 1. Download boost from http://www.boost.org/users/download/#live
 2. Unzip to $\External
-3. From a command prompt run bootstrap.bat
+3. From a command prompt run `bootstrap.bat`
 4. Open a Visual Studio cmd prompt run in the directory above 
 5. for 32 bit:
-   1. Run b2 link=static threading=multi runtime-link=static
+   1. Run `b2 link=static threading=multi runtime-link=static`
    2. Place the lib folder in external\boost_1_57_0\x86\
 6. for 64 bit:
-   1. Run b2 link=static threading=multi runtime-link=static address-model=64
+   1. Run `b2 link=static threading=multi runtime-link=static address-model=64`
    2. Place the lib folder in external\boost_1_57_0\x64\
 
 ##Install WebSockets++ 
