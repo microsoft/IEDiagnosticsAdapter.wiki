@@ -13,10 +13,10 @@ This project makes use of the popular C++ library [Boost](http://www.boost.org/)
 4. Open a Visual Studio cmd prompt run in the directory above 
 5. for 32 bit:
    1. Run `b2 link=static threading=multi runtime-link=static`
-   2. Place the lib folder in external\boost_1_57_0\x86\
+   2. Place the stage\lib folder in external\boost_1_57_0\x86\
 6. for 64 bit:
    1. Run `b2 link=static threading=multi runtime-link=static address-model=64`
-   2. Place the lib folder in external\boost_1_57_0\x64\
+   2. Place the stage\lib folder in external\boost_1_57_0\x64\
 
 ##Install WebSockets++ 
 This projects makes use of the awesome websocket library [WebSocket++](http://www.zaphoyd.com/websocketpp/). If you already have WebSockets++ or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
