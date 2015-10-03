@@ -22,7 +22,7 @@ This project makes use of the popular C++ library [Boost](http://www.boost.org/)
 This projects makes use of the awesome websocket library [WebSocket++](http://www.zaphoyd.com/websocketpp/). If you already have WebSockets++ or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
 
 1. Download the source code zip for the [0.5.0 release](https://github.com/zaphoyd/websocketpp/releases/tag/0.5.0) from github https://github.com/zaphoyd/websocketpp/releases/tag/0.5.0
-2. Unpack the zip into $\external 
+2. Unpack the zip into $\external so now you have $\external\websocketpp-0.5.0
 
 
 ##Using other directories
