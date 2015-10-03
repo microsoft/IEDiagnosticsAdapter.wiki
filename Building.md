@@ -12,7 +12,7 @@ This project makes use of the popular C++ library [Boost](http://www.boost.org/)
 1. Download boost from http://www.boost.org/users/download/#live
 2. Unzip to $\External so now you have $\External\boost_1_59_0
 3. From a command prompt run `bootstrap.bat`
-4. Open a Visual Studio cmd prompt run in the directory above 
+4. Open a Visual Studio cmd prompt ("Developer Command Prompt for VS2013") run in the directory above 
 5. for 32 bit:
    1. Run `b2 link=static threading=multi runtime-link=static toolset=msvc-12.0`
    2. Place the stage\lib folder in external\boost_1_57_0\x86\
