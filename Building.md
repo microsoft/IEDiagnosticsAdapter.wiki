@@ -4,11 +4,13 @@
 For this project we've been working in VS2013 and haven't tested any other build environments so can't recommend them. There is a free version of Visual Studio, the community edition, available from:
 https://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx just download and install it.
 
+Note $ below refers to the root of the project so $\External and $\DebuggerCore are sibling folders.
+
 ##Installing Boost
 This project makes use of the popular C++ library [Boost](http://www.boost.org/), which you'll need to download and setup. If you already have boost or want to install it to a different location follow the steps in [using other directories](#Using-other-directories).
 
 1. Download boost from http://www.boost.org/users/download/#live
-2. Unzip to $\External
+2. Unzip to $\External so now you have $\External\boost_1_59_0
 3. From a command prompt run `bootstrap.bat`
 4. Open a Visual Studio cmd prompt run in the directory above 
 5. for 32 bit:
