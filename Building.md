@@ -38,6 +38,6 @@ If you have any of the external dependencies already on your box you can use the
 
 
 #Building
-Once you're setup building is as easy as opening up the solution in Visual Studio and hitting build. Build will drop the exe in the bin directory (either debug or release). In almost all cases you want to build and test x86 version and ignore the 64 bit build.
+Once you're setup building is as easy as opening up the solution in Visual Studio and hitting build. Build will drop the exe in the bin directory (either debug or release). Fortunately in almost all cases you only need to build and test the x86 version, because even if you run on a 64 bit installation of Windows, Internet Explorer runs its tab processes as 32 bit by default. (It is possible to change this -- and the newer Edge browser does.)
  
 If you see and error that says "ERROR: Module could not be found. Ensure Proxy64.dll is in the same folder as IEDiagnosticsAdaptor.exe" Then you need to build 64bit. The 64 bit build will generate Proxy64.dll and place it in the same directory as IEDiagnosticsAdaptor.exe.
